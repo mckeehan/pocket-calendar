@@ -76,3 +76,7 @@ The layout constants are at the top of `pocket_calendar.py`:
 - `PAD`: margin kept clear of ink inside each note
 - `COLS`, `ROWS`: how many notes fit on each sheet
 - `FIRST_WEEKDAY`: set to `calendar.MONDAY` for Monday-first weeks (headers and weekend shading follow automatically)
+
+## License
+
+[MIT](LICENSE)
